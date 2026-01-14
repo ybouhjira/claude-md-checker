@@ -3,7 +3,7 @@
 > Keep your CLAUDE.md configuration files clean, organized, and optimized.
 
 [![Claude Code Plugin](https://img.shields.io/badge/Claude%20Code-Plugin-blue?style=for-the-badge&logo=anthropic)](https://claude.ai/claude-code)
-[![Version](https://img.shields.io/badge/version-1.0.0-green?style=for-the-badge)](https://github.com/youssefbouhjira/claude-md-checker/releases)
+[![Version](https://img.shields.io/badge/version-1.0.0-green?style=for-the-badge)](https://github.com/ybouhjira/claude-md-checker/releases)
 [![License](https://img.shields.io/badge/license-MIT-orange?style=for-the-badge)](LICENSE)
 
 ## 📋 What is this?
@@ -34,7 +34,7 @@ Add to your `~/.claude/plugins.json`:
 ```json
 {
   "plugins": [
-    "github:youssefbouhjira/claude-md-checker"
+    "github:ybouhjira/claude-md-checker"
   ]
 }
 ```
@@ -42,7 +42,7 @@ Add to your `~/.claude/plugins.json`:
 ### Option 2: Clone locally
 
 ```bash
-git clone https://github.com/youssefbouhjira/claude-md-checker.git ~/.claude/plugins/claude-md-checker
+git clone https://github.com/ybouhjira/claude-md-checker.git ~/.claude/plugins/claude-md-checker
 ```
 
 Then add to `~/.claude/plugins.json`:
