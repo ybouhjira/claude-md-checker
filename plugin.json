@@ -1,7 +1,7 @@
 {
   "name": "claude-md-checker",
-  "version": "1.0.0",
-  "description": "Deep analysis and cleanup tool for CLAUDE.md configuration files",
+  "version": "1.1.0",
+  "description": "Claude Code utilities: CLAUDE.md analyzer and git repo status scanner",
   "author": "Youssef Bouhjira",
   "repository": "https://github.com/ybouhjira/claude-md-checker",
   "commands": [
@@ -9,6 +9,11 @@
       "name": "mdchecker",
       "description": "Analyze and clean up your CLAUDE.md file with categorized suggestions",
       "path": "commands/mdchecker.md"
+    },
+    {
+      "name": "gh",
+      "description": "Show local and GitHub status of all git repos in current folder with ASCII/UML diagram",
+      "path": "commands/gh.md"
     }
   ]
 }

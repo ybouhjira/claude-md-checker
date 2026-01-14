@@ -1,19 +1,42 @@
-# 🔍 Claude MD Checker
+# 🔍 Claude Code Utilities
 
-> Keep your CLAUDE.md configuration files clean, organized, and optimized.
+> CLAUDE.md analyzer + Git repo status scanner with ASCII diagrams
 
 [![Claude Code Plugin](https://img.shields.io/badge/Claude%20Code-Plugin-blue?style=for-the-badge&logo=anthropic)](https://claude.ai/claude-code)
-[![Version](https://img.shields.io/badge/version-1.0.0-green?style=for-the-badge)](https://github.com/ybouhjira/claude-md-checker/releases)
+[![Version](https://img.shields.io/badge/version-1.1.0-green?style=for-the-badge)](https://github.com/ybouhjira/claude-md-checker/releases)
 [![License](https://img.shields.io/badge/license-MIT-orange?style=for-the-badge)](LICENSE)
 
 ## 📋 What is this?
 
-A Claude Code plugin that analyzes your `CLAUDE.md` configuration files and provides:
+A Claude Code plugin with two utilities:
+
+### `/mdchecker` - CLAUDE.md Analyzer
+Analyzes your `CLAUDE.md` configuration files and provides:
 
 - **Deep analysis** of your configuration rules
 - **Categorized suggestions** for what to add, remove, or modify
 - **Interactive checkboxes** to select which cleanups to apply
 - **Safe modifications** with automatic backups
+
+### `/gh` - Git Repo Status Scanner
+Scans all git repos in current folder and shows:
+
+- **Summary stats** (clean, dirty, ahead, behind)
+- **ASCII diagram** of repo status
+- **UML diagram** option (opens in UML Viewer)
+- **Quick action suggestions**
+
+```
+┌─────────────────────────────────────────────────────────────┐
+│                    📁 Projects (58 repos)                   │
+├─────────────────────────────────────────────────────────────┤
+│   ⚠️ DIRTY (30)              ✅ CLEAN (28)                  │
+│   ┌─────────────┐            ┌─────────────┐               │
+│   │ repo1  23∆  │            │ repo-a      │               │
+│   │ repo2  18∆  │───commit──▶│ repo-b      │───synced──▶ ☁️│
+│   └─────────────┘            └─────────────┘     GitHub    │
+└─────────────────────────────────────────────────────────────┘
+```
 
 ## ✨ Features
 
@@ -57,15 +80,19 @@ Then add to `~/.claude/plugins.json`:
 
 ## 📖 Usage
 
+### /mdchecker
 ```bash
-# Analyze both global and project CLAUDE.md
-/mdchecker
+/mdchecker           # Analyze both global and project CLAUDE.md
+/mdchecker global    # Global only
+/mdchecker project   # Project only
+```
 
-# Analyze only global CLAUDE.md
-/mdchecker global
-
-# Analyze only project CLAUDE.md
-/mdchecker project
+### /gh
+```bash
+/gh                  # Simple ASCII output (default)
+/gh simple           # Text-based diagram in terminal
+/gh diagram          # Open visual UML diagram
+/gh both             # Both text output + UML Viewer
 ```
 
 ## 📊 Example Output
