@@ -1,0 +1,14 @@
+{
+  "name": "claude-md-checker",
+  "version": "1.0.0",
+  "description": "Deep analysis and cleanup tool for CLAUDE.md configuration files",
+  "author": "Youssef Bouhjira",
+  "repository": "https://github.com/youssefbouhjira/claude-md-checker",
+  "commands": [
+    {
+      "name": "mdchecker",
+      "description": "Analyze and clean up your CLAUDE.md file with categorized suggestions",
+      "path": "commands/mdchecker.md"
+    }
+  ]
+}
