@@ -1,5 +1,7 @@
 # 🔍 Claude Code Utilities
 
+![Demo](demo.gif)
+
 > CLAUDE.md analyzer + Git repo status scanner with ASCII diagrams
 
 [![Claude Code Plugin](https://img.shields.io/badge/Claude%20Code-Plugin-blue?style=for-the-badge&logo=anthropic)](https://claude.ai/claude-code)
